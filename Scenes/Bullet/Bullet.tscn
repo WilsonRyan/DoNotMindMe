@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bl3aa5twetsum"]
+
+[ext_resource type="Texture2D" uid="uid://c43oqy5pu20jc" path="res://assets/images/bulletRed_outline.png" id="1_7u3a6"]
+[ext_resource type="Script" uid="uid://cnnbamywd3284" path="res://Scenes/Bullet/Bullet.gd" id="1_jy0d1"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jy0d1"]
+height = 34.0
+
+[node name="Bullet" type="Area2D" unique_id=80730875]
+scale = Vector2(0.8, 0.8)
+script = ExtResource("1_jy0d1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1944910815]
+rotation = 1.5707964
+texture = ExtResource("1_7u3a6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1136246362]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_jy0d1")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1737726155]
+rect = Rect2(-27.499998, -16.249998, 51.25, 37.499996)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

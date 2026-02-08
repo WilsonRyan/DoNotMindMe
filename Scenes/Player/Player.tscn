@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://brj02e1bvkvuo"]
+
+[ext_resource type="Script" uid="uid://hosbxdmq553g" path="res://Scenes/Player/Player.gd" id="1_ft8w5"]
+[ext_resource type="Texture2D" uid="uid://bkqcal8m30jh6" path="res://assets/images/survivor1_gun.png" id="1_s0eop"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_s0eop"]
+radius = 13.0
+height = 40.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1132634572]
+z_index = 2
+script = ExtResource("1_ft8w5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1642889207]
+texture = ExtResource("1_s0eop")
+offset = Vector2(10, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1272835458]
+position = Vector2(1, 0)
+shape = SubResource("CapsuleShape2D_s0eop")

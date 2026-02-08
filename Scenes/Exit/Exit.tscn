@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bll0k0gshfrry"]
+
+[ext_resource type="Script" uid="uid://6one7wcxifuu" path="res://Scenes/Exit/Exit.gd" id="1_s21ug"]
+[ext_resource type="Texture2D" uid="uid://kvq73pkpc3rl" path="res://assets/images/exit.png" id="2_47t7y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jtuej"]
+size = Vector2(61, 56)
+
+[node name="Exit" type="Area2D" unique_id=643020562]
+monitoring = false
+script = ExtResource("1_s21ug")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1926431421]
+self_modulate = Color(0, 0.7983431, 3.85046e-07, 1)
+texture = ExtResource("2_47t7y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1692057776]
+position = Vector2(4.5, 4)
+shape = SubResource("RectangleShape2D_jtuej")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

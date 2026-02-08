@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://b17igdxi73dit"]
+
+[ext_resource type="Script" uid="uid://c2qhtkw1oev72" path="res://Scenes/GameUI/GameUi.gd" id="1_mjubw"]
+[ext_resource type="FontFile" uid="uid://ccxqx3lvcofbm" path="res://assets/fonts/LuckiestGuy-Regular.ttf" id="1_s3w5c"]
+[ext_resource type="LabelSettings" uid="uid://o587wb3hvjnh" path="res://assets/lg_d_orange_64.tres" id="3_smc31"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_mjubw"]
+font = ExtResource("1_s3w5c")
+font_size = 27
+
+[node name="GameUI" type="Control" unique_id=1943903920]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+script = ExtResource("1_mjubw")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=170072347]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="ScoreLabel" type="Label" parent="MarginContainer" unique_id=123784163]
+layout_mode = 2
+size_flags_vertical = 0
+text = "0/10000"
+label_settings = SubResource("LabelSettings_mjubw")
+
+[node name="TimeLabel" type="Label" parent="MarginContainer" unique_id=1354656422]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+text = "0:00"
+label_settings = SubResource("LabelSettings_mjubw")
+
+[node name="ExitLabel" type="Label" parent="MarginContainer" unique_id=1669024246]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+text = "GO TO EXIT"
+label_settings = SubResource("LabelSettings_mjubw")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1859608467]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.42352942, 0.42352942, 0.68235296)
+
+[node name="GameOverLabel" type="Label" parent="ColorRect" unique_id=1165915800]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -170.0
+offset_top = -33.0
+offset_right = 170.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+text = "Game Over"
+label_settings = ExtResource("3_smc31")

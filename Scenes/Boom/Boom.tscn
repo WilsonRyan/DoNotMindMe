@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://541wc7llxpe3"]
+
+[ext_resource type="Texture2D" uid="uid://cjjpn5hivar5n" path="res://assets/spritesheets/EXPLOSION_ANIMATION.png" id="1_81430"]
+
+[node name="Boom" type="Node2D" unique_id=831891418]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=352492456]
+texture = ExtResource("1_81430")
